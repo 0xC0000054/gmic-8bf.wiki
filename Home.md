@@ -16,6 +16,8 @@ A filter plug-in for Adobe® Photoshop® and other compatible software that inte
 
 Adobe Photoshop: [[Installing in Photoshop]]
 
+XnView: [[Installing in XnView]]
+
 ### Updating
 
 Follow the installation instructions above and allow any existing files to be replaced.
