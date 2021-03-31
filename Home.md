@@ -12,6 +12,10 @@ A filter plug-in for Adobe® Photoshop® and other compatible software that inte
 3. Restart your host application.
 4. The plug-in will now be available as the G'MIC-Qt menu item in the GMIC category.
 
+### Installing in Specific Hosts
+
+Adobe Photoshop: [[Installing in Photoshop]]
+
 ### Updating
 
 Follow the installation instructions above and allow any existing files to be replaced.
