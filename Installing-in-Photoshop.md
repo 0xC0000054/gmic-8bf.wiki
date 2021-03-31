@@ -38,6 +38,6 @@ The following image shows how the Photoshop CC plug-ins folder should look after
 
 ![Photoshop plug-in folder after install](images/install/photoshop/installed-CC.png)
 
-After installation the plug-in can be found as the G'MIC-Qt menu item in the GMIC of the Filters menu.
+After installation the plug-in can be found as the G'MIC-Qt menu item in the GMIC category of the Filters menu.
 
 ![Photoshop Filter menu](images/install/photoshop/MenuLocation.png)
