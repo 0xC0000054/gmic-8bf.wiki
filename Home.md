@@ -2,7 +2,7 @@ A filter plug-in for Adobe® Photoshop® and other compatible software that inte
 
 ## System Requirements
 
-* Windows* 7, 8 or 10.
+* Windows 7, 8 or 10.
 * A compatible 32-bit or 64-bit host application.
 
 ## Installation
