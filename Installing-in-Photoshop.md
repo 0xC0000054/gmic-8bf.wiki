@@ -1,5 +1,3 @@
-## Installing in Photoshop
-
 This page describes the G'MIC 8bf filter plug-in installation for Photoshop.
 
 ### Default Plug-In Folder Location
