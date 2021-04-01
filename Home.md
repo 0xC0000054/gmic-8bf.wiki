@@ -14,9 +14,9 @@ A filter plug-in for Adobe® Photoshop® and other compatible software that inte
 
 ### Installing in Specific Hosts
 
-Adobe Photoshop: [[Installing in Photoshop]]
-
-XnView: [[Installing in XnView]]
+Adobe Photoshop: [[Installing in Photoshop]]   
+Affinity Photo: [[Installing in Affinity Photo]]   
+XnView: [[Installing in XnView]]   
 
 ### Updating
 
